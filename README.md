@@ -1,6 +1,6 @@
 # Finite dictionaries for rational tensor comparison
 
-**Lean 4.36.0** · [Read the statement](Challenge.lean) · [Read the proofs](Solution.lean) · [Check the result](VERIFICATION.md)
+**Research draft · Lean 4.36.0 · Pending human review** · [Read the statement](Challenge.lean) · [Read the proofs](Solution.lean) · [Check the result](VERIFICATION.md)
 
 Suppose you have many copies of one array of numbers, the supply $Y$. You want to produce another array, the target $X$. Each participant, called a *site*, can act on its own coordinate. As the number of copies grows, can these local operations do the job?
 
@@ -23,6 +23,12 @@ In the theorem, a test has a prescribed size limit. It might take very large coe
 
 Here integral entries in the two middle statements use the ring of integers of the rational field. The finite estimate is written over the ordinary integers.
 
+## Related results and limits
+
+In [*The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI*](https://hexagonmath.org/pdf/2612.04265v1#page=16), Tokuhiro Eto compares two arithmetic preorders on integral tensors and connects their monotonicity conditions (Theorems 4.3 and 4.5). The rational equivalence above compares dyadic matrices with finite packets. In particular, it does not extend Eto’s unrestricted-growth equivalence to nonintegral supplies. The example in Theorem 4.3(d) shows why this distinction matters.
+
+A single dictionary for all sufficiently large powers does not by itself give the condition for **every prescribed partition into bounded seeds** in [Eto’s Appendix B.2](https://hexagonmath.org/pdf/2612.04265v1#page=51). We leave that question open. The [companion review note](https://github.com/skippyssk/RationalTensorBridge/blob/main/ReviewNote.md#comparison-with-eto) asks how the two formulations correspond.
+
 ## Where the proof comes from
 
 The two pinned source developments supply essential ingredients. This project gives a source-based comparison. It makes no claim of priority.
@@ -33,7 +39,7 @@ The two pinned source developments supply essential ingredients. This project gi
 
 The finite-site claim needs at least one site. With no sites, local matrix products are empty products, hence $+1$, whereas packets can carry the scalar $-1$. A small number of positive units cannot approximate $-1$ at all required dyadic scales. The companion research development treats this boundary explicitly.
 
-The four statements do not identify the entire upstream theories, establish a converse for bare singleton weighted restriction, or prove a number-theoretic conjecture. The broader correspondence between functionals and prices belongs to the separate native development.
+The four statements do not identify the entire upstream theories, establish a converse for bare singleton weighted restriction, or prove a number-theoretic conjecture. The broader correspondence between functionals and prices belongs to the [separate native development](https://github.com/skippyssk/RationalTensorBridge).
 
 ## Reproduce locally
 

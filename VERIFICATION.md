@@ -34,3 +34,7 @@ The registry has not run these checks. Neither registration nor independent huma
 - **18 comparison modules.** Taken from the native development. The port also exposes a helper called `value` in Spectrum. PacketStatement imports Mathlib and appends the integral definitions used in the independent Challenge. Its original rational definitions remain identical to those in the native proof.
 
 The v0.4 schema used for this check had SHA-256 `251bf810801c69c771db60a139854acb8bffb4a9903c7d7d4291d781215c19c2`. The registry metadata validator had SHA-256 `264b7da57bd099b7cd4da15b580b32978671a60b8b396c60920f584176224cc3`. Registry policy and supported toolchains may change.
+
+## Review revision
+
+The [verified source snapshot](https://github.com/skippyssk/FiniteTensorComparison/tree/3cc282e0e2580efd0e5244d38565b9c52224305d) predates the related-work discussion. The only changes are documentation, a bibliographic entry in the metadata and the refreshed checksums. The metadata was validated again after the addition. All 110 Lean sources, the Lake configuration, the toolchain pin, the checker script, the Comparator configuration and the proof transcripts are unchanged. The [native snapshot](https://github.com/skippyssk/RationalTensorBridge/tree/51844918e9e6af4216582a8591165914e812b4fa) supplies the comparison source hashes in the source map.

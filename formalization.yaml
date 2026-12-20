@@ -40,6 +40,14 @@ sources:
     relationship: background
     note: "Historical source of the development rewritten by Sernau. We use the pinned rewrite."
     author_endorsement: not-contacted
+  - title: "The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI"
+    authors: ["Tokuhiro Eto"]
+    type: paper
+    id: "https://hexagonmath.org/pdf/2612.04265v1"
+    location: "Hexagon 2612.04265v1, Theorems 4.3 and 4.5, Appendices B.2 and E"
+    relationship: background
+    note: "Related comparison of arithmetic preorders identified after the Lean sources were frozen. The finite packet criterion does not assert the blocked condition for all bounded seed partitions."
+    author_endorsement: not-contacted
 related_formalizations:
   - id: "https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2"
     relationship: builds-on
