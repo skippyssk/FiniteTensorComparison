@@ -1,0 +1,107 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Finite dictionaries for rational tensor comparison"
+  description: >-
+    For rational tensors with finitely many sites and at least one site, dyadic approximation by local
+    matrices is equivalent to a finite dictionary of rational restrictions. One dictionary works at all
+    sufficiently large powers for each choice of rates. On integral arrays with nonempty local coordinate
+    sets, both criteria agree with a bounded linear test after arbitrary grouping of sites.
+    A finite Fourier estimate gives explicit bounds in the reverse direction.
+  authors: ["David Gehring"]
+  responsible_maintainers: ["David Gehring"]
+  license: Apache-2.0
+classification:
+  arxiv: ["math.RA", "math.NT"]
+  msc2020: ["15A69"]
+sources:
+  - title: "OpenAI math, Lean formalizations of arithmetic tensor geometry and related results"
+    type: other
+    id: "https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/lean"
+    relationship: adapts
+    location: "OAI/NumberTheory, in particular EllipticRank/Star/Base/Buy.lean and RankCircuits/Modular/Comparison.lean"
+    note: "Uses the comparison, packet and purchase results. Includes three compatibility edits detailed in Compatibility.diff."
+    license: Apache-2.0
+    author_endorsement: not-contacted
+  - title: "abc, Riemann, Vojta and related theorems, in Lean 4"
+    type: other
+    id: "https://github.com/lsernau/abc-lean/tree/6b1a33c1a32933e35fb9584b09ac00f74f4eea16"
+    contributors:
+      - name: "Luke Sernau"
+        role: "Simplification with Claude"
+    relationship: adapts
+    location: "src/Lib/AsymptoticSpectrum/Tensor and src/New/Seed/Tensor"
+    note: "Uses the integral tensor machinery in Sernau's rewrite. The test here is written out with explicit binary images and integral coefficients."
+    license: Apache-2.0
+    author_endorsement: not-contacted
+  - title: "Alpöge, Anonymous and Claude, original Lean development"
+    type: other
+    id: "https://math.mit.edu/~drew/alpoge-anon-claude/"
+    relationship: background
+    note: "Historical source of the development rewritten by Sernau. We use the pinned rewrite."
+    author_endorsement: not-contacted
+related_formalizations:
+  - id: "https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2"
+    relationship: builds-on
+    note: "The rational tensor library provides the native order and a finite-purchase theorem."
+  - id: "https://github.com/lsernau/abc-lean/tree/6b1a33c1a32933e35fb9584b09ac00f74f4eea16"
+    relationship: builds-on
+    note: "The integral tensor library supplies image and power operations."
+status:
+  scope: >-
+    Four statements in Challenge.lean. The rational statement allows empty coordinate types.
+    The two integral equivalences require nonempty local types. Each comparison uses a finite
+    nonempty site set. The fourth theorem is a finite quantitative implication.
+    The general price correspondence, the converse for bare singleton weighted restriction,
+    other number fields and equivalence of entire mathematical theories are outside these statements.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: ["OpenAI Codex (exact backend versions unverified)"]
+      framework: "Codex"
+      tool_setup: "AI research and proof development by Astra in Codex and delegated coding agents. Codex prepared the module port, comparator statements, additional proofs, source checks and documentation using Lean 4.36.0, Lake, Git and Python."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local Windows and Linux environments"
+      prompting_notes: "Compare the actual pinned tensor definitions, isolate an explicit theorem, check scope and independently replay the proof."
+  spend_usd: "not tracked"
+  notes: >-
+    David Gehring initiated and directed the comparison and takes responsibility as project maintainer.
+    AI agents produced the formal mathematics and exposition. The authorship field identifies the human project lead.
+fidelity:
+  divergences: >-
+    This is a source-based comparison. It adapts upstream definitions into explicit coordinate formulas.
+    The bounded linear test quantifies over regroupings and all finite output sets. A finite list is chosen
+    before the test. No converse for unrestricted singleton weighted comparison is asserted.
+review:
+  status: "Self-assessed with local machine verification. No independent human refereeing."
+  reviewers: []
+  notes: "Checked the source revisions, quantifier order, finite and nonempty hypotheses, statement alignment and proof dependencies locally. See VERIFICATION.md for the exact verification scope."
+alignment:
+  namespace: "FinitePackets and TensorComparison"
+  statements:
+    - source: "Finite dictionary criterion using the upstream purchase theorem"
+      lean: "FinitePackets.equivalence"
+      module: "Solution"
+      status: proved
+      note: "The dictionary may depend on the test and overhead rates. It is fixed before the tensor power."
+    - source: "Coordinate form of the comparison with grouped binary images"
+      lean: "TensorComparison.dictionary_iff_bounded"
+      module: "Solution"
+      status: proved
+      note: "On integral arrays interpreted in the rationals, finite packets are equivalent to the grouped bounded test."
+    - source: "Integral matrix comparison and bounded detection"
+      lean: "TensorComparison.equivalence"
+      module: "Solution"
+      status: proved
+      note: "Dyadic comparison agrees with bounded detection for nonempty local coordinate sets."
+    - source: "Quantitative Fourier step in the proof"
+      lean: "TensorComparison.fourier"
+      module: "Solution"
+      status: proved
+      note: "Finite-dimensional implication with explicit powers of two and bounds on the number, dimension and entries of the supplied vectors."
+acknowledgements: "Built on OpenAI math, the Alpöge–Anonymous–Claude work and Sernau's simplification with Claude. Uses Lean, Mathlib, Comparator, con-ron and NanoDa."

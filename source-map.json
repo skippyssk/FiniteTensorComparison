@@ -1,0 +1,758 @@
+{
+  "ActualBack.lean": {
+    "source": "RationalTensorBridge",
+    "revision": "see source_sha256",
+    "path": "ActualBack.lean",
+    "source_sha256": "34bdc02b5072bcaa87740c96f1a6d40a5ee3f3478df1c014c1504330aa439d3a",
+    "module_sha256": "40d5a31cf1a00263aeebe32c2149cf3f0ef6fb5f150869cf8f643c1fbadd31ce"
+  },
+  "ActualBuy.lean": {
+    "source": "RationalTensorBridge",
+    "revision": "see source_sha256",
+    "path": "ActualBuy.lean",
+    "source_sha256": "ab06c2ce2e8cc7700ee535e2f3c03dfb86118d181cf4659ff1aeeb89fe1d94da",
+    "module_sha256": "d3ff40a338312a84c49888f778e3909e89803d746ca2dc8f72753737876c4476"
+  },
+  "ActualClear.lean": {
+    "source": "RationalTensorBridge",
+    "revision": "see source_sha256",
+    "path": "ActualClear.lean",
+    "source_sha256": "6f270dac5df55f772ccb7a10498bc2e4850e5048b9bc07ad6ea1191e4462d4f3",
+    "module_sha256": "2f4491b4a64b72fbdf1b88e927cb58cfd751b8c6e6c93e6ae6ac7b1028dbcc3a"
+  },
+  "ActualComparison.lean": {
+    "source": "RationalTensorBridge",
+    "revision": "see source_sha256",
+    "path": "ActualComparison.lean",
+    "source_sha256": "b5006828cdc7b461b9d842ce97e2266e5d134343e3ea2cfa62488bb433bad087",
+    "module_sha256": "130a82345d8f97d004537286d50a0a9eda39df10e21bf1ce36bdc4a5a01b0168"
+  },
+  "ActualDefs.lean": {
+    "source": "RationalTensorBridge",
+    "revision": "see source_sha256",
+    "path": "ActualDefs.lean",
+    "source_sha256": "831f946fc514ec3ed416e1242a1cb31d906886c7a9fcbb8a8e32bf3952dcc971",
+    "module_sha256": "b25050ed148720ebda04fbd1d102f75d28e24e063dbb197f6f35aabea4acae1a"
+  },
+  "ActualFourier.lean": {
+    "source": "RationalTensorBridge",
+    "revision": "see source_sha256",
+    "path": "ActualFourier.lean",
+    "source_sha256": "b6611ee7504c0824cc72f7e32b6b2235098d478c57089f19af856fa1d4dab8a1",
+    "module_sha256": "16d0df3053fdf77a07f62cd8d767d42a8abe393d769027648b9892631c58e39a"
+  },
+  "ActualMask.lean": {
+    "source": "RationalTensorBridge",
+    "revision": "see source_sha256",
+    "path": "ActualMask.lean",
+    "source_sha256": "a67c4836c4c1ab02a6ae2a93b1157ca7ef909afd5fc678c5eaf33dae60ba773b",
+    "module_sha256": "55d8954ad13fdd407e3968ae5e94742f06c815b0d04acf752dd696b0a523f7a8"
+  },
+  "ActualOrder.lean": {
+    "source": "RationalTensorBridge",
+    "revision": "see source_sha256",
+    "path": "ActualOrder.lean",
+    "source_sha256": "ac704e2497e5c7227491b5f32022c381bea0381d666ebedea59f53443488e1d7",
+    "module_sha256": "9aaf9589c3148c5b675d892a916979db3904555313b4cdfd7bde2d8b52f3b3d7"
+  },
+  "ActualPackets.lean": {
+    "source": "RationalTensorBridge",
+    "revision": "see source_sha256",
+    "path": "ActualPackets.lean",
+    "source_sha256": "960076531c1cbf943d4c85c22b4e05a176178f761b2e01ffc6585493ebd9cec3",
+    "module_sha256": "24ca550de3f669202501b6caed3447f397672c5587b5c0ff067d82c19e5d9283"
+  },
+  "ActualPoint.lean": {
+    "source": "RationalTensorBridge",
+    "revision": "see source_sha256",
+    "path": "ActualPoint.lean",
+    "source_sha256": "2157f8782276fd883d4e7702720a02babb28091894cbcbdfb54fd0f8b759cda7",
+    "module_sha256": "45ec9fe346d55843ebe6562b771ff53199fe488be9f4dc5f350308c6fe6b90ce"
+  },
+  "ActualPre.lean": {
+    "source": "RationalTensorBridge",
+    "revision": "see source_sha256",
+    "path": "ActualPre.lean",
+    "source_sha256": "a2e664859fbb4d8fc6835380bcc23fac5982f5b5d906283ad8b1b5e8aa69128f",
+    "module_sha256": "bd084c58e2f8df5349cdb5fa9aba084bb3decc59d9bcb6befbfb375eec6da572"
+  },
+  "ActualRational.lean": {
+    "source": "RationalTensorBridge",
+    "revision": "see source_sha256",
+    "path": "ActualRational.lean",
+    "source_sha256": "78a6b6334e20440f097fe0f58462f76b91c896c7c565489408eba42ec35b456c",
+    "module_sha256": "aa4580531d88c14acb021d03df0d9f8f532541c659b0505a55b034c79d534bb0"
+  },
+  "ActualSpan.lean": {
+    "source": "RationalTensorBridge",
+    "revision": "see source_sha256",
+    "path": "ActualSpan.lean",
+    "source_sha256": "acd42d7f71260949a18029dccd16650c84b03c0239716e43e2ab88e07537385f",
+    "module_sha256": "4ab634cd5ff4dfb21c616cc8a0626b744efa8504ed58f1a27f5ff2c6d6296102"
+  },
+  "ActualTicket.lean": {
+    "source": "RationalTensorBridge",
+    "revision": "see source_sha256",
+    "path": "ActualTicket.lean",
+    "source_sha256": "c420c646a10381e01c7f452d243049b651613b2c1bc63cd3dd895d088bde995d",
+    "module_sha256": "c310171147cfe46ea9bbc65ef114455d8e0c0f024baf36c8b0178d69fa225a64"
+  },
+  "Lib/Analysis/TensorPowerTrick.lean": {
+    "source": "lsernau/abc-lean",
+    "revision": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+    "path": "src/Lib/Analysis/TensorPowerTrick.lean",
+    "source_sha256": "6f2627396d615bf1c0945aed5f77e0b15ef9bfeefb8d9b57b47eaf8f704f4fe9",
+    "module_sha256": "53f3295135e7060cd7a03fa2a5d9d51ad916c29bb4a703dd56f4c533343ebe8c"
+  },
+  "Lib/AsymptoticSpectrum/Tensor/Classes.lean": {
+    "source": "lsernau/abc-lean",
+    "revision": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+    "path": "src/Lib/AsymptoticSpectrum/Tensor/Classes.lean",
+    "source_sha256": "1c8f077358adf4fae469aed1f55ac1250029c0f128844c25798bc7f7ef506910",
+    "module_sha256": "4ff0749d241d7c427b836008edde124db6275d258094080ea66425f490b01b9c"
+  },
+  "Lib/AsymptoticSpectrum/Tensor/Image.lean": {
+    "source": "lsernau/abc-lean",
+    "revision": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+    "path": "src/Lib/AsymptoticSpectrum/Tensor/Image.lean",
+    "source_sha256": "403f27909a129ffbe514da859e8a609acd8117c76cfcb2900349630dfafe0618",
+    "module_sha256": "a1106e6199d512446f12e773e9c839625b3ee4462a18e45bfa5183f0e1885a1d"
+  },
+  "Lib/AsymptoticSpectrum/Tensor/Mass.lean": {
+    "source": "lsernau/abc-lean",
+    "revision": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+    "path": "src/Lib/AsymptoticSpectrum/Tensor/Mass.lean",
+    "source_sha256": "c4739972e3a683fd3128338fe522031737277be1f0075f0b1798ff8d4954451b",
+    "module_sha256": "7025d25c0c9010990068e5bc850163dd67ab5234eff1a66a7d61cb32b19385ba"
+  },
+  "Lib/AsymptoticSpectrum/Tensor/Scalars.lean": {
+    "source": "lsernau/abc-lean",
+    "revision": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+    "path": "src/Lib/AsymptoticSpectrum/Tensor/Scalars.lean",
+    "source_sha256": "9b60107edc0310d3246848df592655f777b2b5ac234caf8e8c78de0cf86a4d46",
+    "module_sha256": "9b6c57b68f6d1e3d7ec5031c911c7dbede878f66eafc806ebe5a3e5ea3b370d3"
+  },
+  "Lib/Combinatorics/Setoid.lean": {
+    "source": "lsernau/abc-lean",
+    "revision": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+    "path": "src/Lib/Combinatorics/Setoid.lean",
+    "source_sha256": "6bb1335de2cf42e7eff799ba53e495492218f9b6dc2aeb837b90ba50710b2675",
+    "module_sha256": "bf7d8b3eea7aab336dc7d7087e81826d333d0b87be84f99d8d31c33b9b1411a5"
+  },
+  "Lib/CommAlg/Generators.lean": {
+    "source": "lsernau/abc-lean",
+    "revision": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+    "path": "src/Lib/CommAlg/Generators.lean",
+    "source_sha256": "4166706bf254c4031bebeed0a46e437952b1daa82a42f6ab27eb1ff1e327af58",
+    "module_sha256": "76f7ecabe0a832ddbe97bde4f4ad79f13583a6ee2afa3bc325baa424f30b144f"
+  },
+  "Lib/Derivation/Basic.lean": {
+    "source": "lsernau/abc-lean",
+    "revision": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+    "path": "src/Lib/Derivation/Basic.lean",
+    "source_sha256": "ac8f1b4057599e59c9a6804f91a0875724d450590b941fa8992dff161bafa7e9",
+    "module_sha256": "62c37bf2939e93d0d9880073a1f443f1e997cf3194277d0927f493a401fcd607"
+  },
+  "Lib/Entropy/MethodOfTypes.lean": {
+    "source": "lsernau/abc-lean",
+    "revision": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+    "path": "src/Lib/Entropy/MethodOfTypes.lean",
+    "source_sha256": "1c865aa7adb02fc3efe2b3cd61e90a131d21524c789427ff8d87818c57647458",
+    "module_sha256": "12926822bb6ee81af8068b5303f5597a8b1dfaa3a072e9a6cef559b2011e45c4"
+  },
+  "Lib/Growth/Logarithm.lean": {
+    "source": "lsernau/abc-lean",
+    "revision": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+    "path": "src/Lib/Growth/Logarithm.lean",
+    "source_sha256": "cf62eb25c0d5f7dca6b17d422272145d9d9a4e2e24851c2c1743772e7782eca7",
+    "module_sha256": "ef46384135d563a999986e151bfb85cb8941633806e84a7670a9ccd96d368b82"
+  },
+  "Lib/LinearAlgebra/Determinant/Bounds.lean": {
+    "source": "lsernau/abc-lean",
+    "revision": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+    "path": "src/Lib/LinearAlgebra/Determinant/Bounds.lean",
+    "source_sha256": "c88322e5bab462fb72565fe35b74f29154c73d1846fab9d2a9a1cf5acfb17c5d",
+    "module_sha256": "acb5a4403066f228e4b196ebab0d70af27ca603eb04f832478c8d0e108614db7"
+  },
+  "Lib/NumberField/House/Bounds.lean": {
+    "source": "lsernau/abc-lean",
+    "revision": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+    "path": "src/Lib/NumberField/House/Bounds.lean",
+    "source_sha256": "0bae43b97d105e80c694c4f1a436ab628b41b83c65ea1e370bb9cdd3a1bd7263",
+    "module_sha256": "2ffc7ffff1de12739114077909bb49c928526d3b860867a9836d381f606f663a"
+  },
+  "Lib/Valuation/AbsoluteValue/Basic.lean": {
+    "source": "lsernau/abc-lean",
+    "revision": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+    "path": "src/Lib/Valuation/AbsoluteValue/Basic.lean",
+    "source_sha256": "e2f3d1fbb29151ef3e616a6a03fa5ee5bc3d88a31e5565eab1a11c8a49639abe",
+    "module_sha256": "07503f7285c111eba974739c923e1c4cd14898a67071d4c8b04983afe4897a1f"
+  },
+  "Lib/Valuation/Congruence.lean": {
+    "source": "lsernau/abc-lean",
+    "revision": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+    "path": "src/Lib/Valuation/Congruence.lean",
+    "source_sha256": "b2622069a8f7cf7a99a333c0349831aa31f5365b00e1bab1e72c90611dd700af",
+    "module_sha256": "bdd46e29575e85971f0235728957387d67f08f1088876c0950b1f89578dc4a9b"
+  },
+  "Modular.lean": {
+    "source": "RationalTensorBridge",
+    "revision": "see source_sha256",
+    "path": "Modular.lean",
+    "source_sha256": "3cb5c08da3ffd3e53b5fb76970654305cb15129daf063f98c20658fc85f4c782",
+    "module_sha256": "ce4526115443694ff6ff14f0791a316149959769fdb2d801c97bde08be98f5e9"
+  },
+  "New/Seed/Tensor/AsymptoticRestriction.lean": {
+    "source": "lsernau/abc-lean",
+    "revision": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+    "path": "src/New/Seed/Tensor/AsymptoticRestriction.lean",
+    "source_sha256": "51a0eb2bd9f86b9fa8e17a05fcfd519ade4f175eb63205bf95b7c7c88d419799",
+    "module_sha256": "7a8783975593e561e0160ef9b72ec454f03276bf8b1d92c8a72e873de1f860b2"
+  },
+  "New/Seed/Tensor/Functional.lean": {
+    "source": "lsernau/abc-lean",
+    "revision": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+    "path": "src/New/Seed/Tensor/Functional.lean",
+    "source_sha256": "530b02af9b9b789e218c3e989550c0d01572f3342924081c214894aeee65d845",
+    "module_sha256": "9ed0da7619619b51eb0c42fa65a95101b94db13f119cbb41cc55efd1e751c822"
+  },
+  "New/Seed/Tensor/Hull.lean": {
+    "source": "lsernau/abc-lean",
+    "revision": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+    "path": "src/New/Seed/Tensor/Hull.lean",
+    "source_sha256": "10ce0f0c7d9c955af91b93a8fd439c2859d83951a60c9dcb768cd7d873517754",
+    "module_sha256": "eaa3a7a6bba13a503d56811843cc22858e2ccef2f5099985f398d0002665c516"
+  },
+  "New/Seed/Tensor/Sums.lean": {
+    "source": "lsernau/abc-lean",
+    "revision": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+    "path": "src/New/Seed/Tensor/Sums.lean",
+    "source_sha256": "6e9ddf7f16e44fecf7f3c064a0a096f245f094e86a800e1cebc66404a6128042",
+    "module_sha256": "d3a4fc0990d694a79bd78b806dd36e370eafce89f367d237d68274bab26114cd"
+  },
+  "OAI/Logic/Equiv/ApplyEq.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/Logic/Equiv/ApplyEq.lean",
+    "source_sha256": "f62c1269c702a61e231a2f0eb07d9f03d6060a34263615dbe9bdeb2c9062eecd",
+    "module_sha256": "f62c1269c702a61e231a2f0eb07d9f03d6060a34263615dbe9bdeb2c9062eecd"
+  },
+  "OAI/NumberTheory/EllipticRank/Star/Base/Buy.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/EllipticRank/Star/Base/Buy.lean",
+    "source_sha256": "a68903d6c81942837e5b947550704e3b6096d7590856665706f1556fb751f61c",
+    "module_sha256": "a68903d6c81942837e5b947550704e3b6096d7590856665706f1556fb751f61c"
+  },
+  "OAI/NumberTheory/EllipticRank/Star/Power/Balance.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/EllipticRank/Star/Power/Balance.lean",
+    "source_sha256": "4c3ff54813d0e86097d007bb235ea4d40ac75536f9a9cd5069f9c2719296699d",
+    "module_sha256": "4c3ff54813d0e86097d007bb235ea4d40ac75536f9a9cd5069f9c2719296699d"
+  },
+  "OAI/NumberTheory/EllipticRank/Star/Power/Keys.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/EllipticRank/Star/Power/Keys.lean",
+    "source_sha256": "bc425bc3639e545761c92aae920f38a551c012a2c183cbf5c4840f6c086974d9",
+    "module_sha256": "bc425bc3639e545761c92aae920f38a551c012a2c183cbf5c4840f6c086974d9"
+  },
+  "OAI/NumberTheory/EllipticRank/Star/Power/Punch.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/EllipticRank/Star/Power/Punch.lean",
+    "source_sha256": "036eb1df78a4c4334954ae4b57cbe7b0654c0f6c1b3bfdf4dcd7c6df5d454adc",
+    "module_sha256": "036eb1df78a4c4334954ae4b57cbe7b0654c0f6c1b3bfdf4dcd7c6df5d454adc"
+  },
+  "OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Basic.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Basic.lean",
+    "source_sha256": "7d17a8ee3a996275b26b0d2325033fc470276e915c68d6f63b47601ba1bd8bb0",
+    "module_sha256": "7d17a8ee3a996275b26b0d2325033fc470276e915c68d6f63b47601ba1bd8bb0"
+  },
+  "OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Defs.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Defs.lean",
+    "source_sha256": "c819e004d688de160f6afb5bd4e467566ee081adfcdf8bf09f7974544b30fbbf",
+    "module_sha256": "c819e004d688de160f6afb5bd4e467566ee081adfcdf8bf09f7974544b30fbbf"
+  },
+  "OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Envelope/Extract.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Envelope/Extract.lean",
+    "source_sha256": "f689523827c58de6d2e15de527c1e2ffe6a606b7c9d9cd22997196a9bb4b3958",
+    "module_sha256": "f689523827c58de6d2e15de527c1e2ffe6a606b7c9d9cd22997196a9bb4b3958"
+  },
+  "OAI/NumberTheory/ExtendedRiemannHypothesis/Price/IRes.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/IRes.lean",
+    "source_sha256": "49e8c8305a28895deaa369774ac64fc078bab35372dc87c9667f5bf0173c0e51",
+    "module_sha256": "49e8c8305a28895deaa369774ac64fc078bab35372dc87c9667f5bf0173c0e51"
+  },
+  "OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Soft.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Soft.lean",
+    "source_sha256": "4c830d4b1ea63d02d72e71b84eb01993990c444229d32ead562c9886928cdace",
+    "module_sha256": "4c830d4b1ea63d02d72e71b84eb01993990c444229d32ead562c9886928cdace"
+  },
+  "OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Sum.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Sum.lean",
+    "source_sha256": "fa3cf059539e772f60a1be3d572fbbead48e678a98ae50ee664a6f04aa12174f",
+    "module_sha256": "fa3cf059539e772f60a1be3d572fbbead48e678a98ae50ee664a6f04aa12174f"
+  },
+  "OAI/NumberTheory/ExtendedRiemannHypothesis/Price/View/Basic.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/View/Basic.lean",
+    "source_sha256": "bc719f46d9a7e0c8ca4ccd3e7a0da69d971068baa92197699b1c1cdefd26418f",
+    "module_sha256": "bc719f46d9a7e0c8ca4ccd3e7a0da69d971068baa92197699b1c1cdefd26418f"
+  },
+  "OAI/NumberTheory/ExtendedRiemannHypothesis/Price/View/Defs.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/View/Defs.lean",
+    "source_sha256": "d5a7aff6b5c70569f32896c05a3886b421504feaa7e2c1f0ddb5f03f9b827298",
+    "module_sha256": "d5a7aff6b5c70569f32896c05a3886b421504feaa7e2c1f0ddb5f03f9b827298"
+  },
+  "OAI/NumberTheory/ExtendedRiemannHypothesis/Price/View/Expansion.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/View/Expansion.lean",
+    "source_sha256": "cbf90cb0513d94db9d6b659ca6d4c0e1afd3e5181bd30b6f257a1387caabf03f",
+    "module_sha256": "cbf90cb0513d94db9d6b659ca6d4c0e1afd3e5181bd30b6f257a1387caabf03f"
+  },
+  "OAI/NumberTheory/ExtendedRiemannHypothesis/Price/View/Push.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/View/Push.lean",
+    "source_sha256": "7b6c5a1dd625005320fcd6ce5c159f6354cf7ddd7df0ee8ec6c1627a85da19f0",
+    "module_sha256": "7b6c5a1dd625005320fcd6ce5c159f6354cf7ddd7df0ee8ec6c1627a85da19f0"
+  },
+  "OAI/NumberTheory/RankCircuits/Fan/Trim.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/Fan/Trim.lean",
+    "source_sha256": "e6c61a28407e8cbfa13a6c433c80ee2f16dc4656445931fdb7a451cba704cf7e",
+    "module_sha256": "e6c61a28407e8cbfa13a6c433c80ee2f16dc4656445931fdb7a451cba704cf7e"
+  },
+  "OAI/NumberTheory/RankCircuits/MNP.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/MNP.lean",
+    "source_sha256": "547fa485db7cdfd49a39b3b8f6e06aa730f279e83bbb2a8b3b4f69ac0df4be47",
+    "module_sha256": "547fa485db7cdfd49a39b3b8f6e06aa730f279e83bbb2a8b3b4f69ac0df4be47"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Additivity.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/Modular/Additivity.lean",
+    "source_sha256": "e9dcdc3f832f8af2e2b84c2eb85fcb211520a2fe7da6da9cb7c96def9ad147e5",
+    "module_sha256": "e9dcdc3f832f8af2e2b84c2eb85fcb211520a2fe7da6da9cb7c96def9ad147e5"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Approx.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/Modular/Approx.lean",
+    "source_sha256": "a13e12cd9b58b3f66abc4fa488e12d9248bbd5725bddda129556f6b421af89ab",
+    "module_sha256": "a13e12cd9b58b3f66abc4fa488e12d9248bbd5725bddda129556f6b421af89ab"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Binary.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/Modular/Binary.lean",
+    "source_sha256": "6ee4b2863cb01c1e8ad73b1770811d1152ab671dadd3e7c489e4ccb7f849a057",
+    "module_sha256": "6ee4b2863cb01c1e8ad73b1770811d1152ab671dadd3e7c489e4ccb7f849a057"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Calculus.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/Modular/Calculus.lean",
+    "source_sha256": "1740edd98de61c01b571b61ac0119064b58165776606777608a99a1b0841dd09",
+    "module_sha256": "1740edd98de61c01b571b61ac0119064b58165776606777608a99a1b0841dd09"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Comparison.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/Modular/Comparison.lean",
+    "source_sha256": "04458d8673316ab65db9133c03d34fc3c854065fc18b90dba9212acfe4206825",
+    "module_sha256": "04458d8673316ab65db9133c03d34fc3c854065fc18b90dba9212acfe4206825"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Cost.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/Modular/Cost.lean",
+    "source_sha256": "7962f68f00d619067662b226453fad45ba46930d1607d2aba23d5791b79b3df1",
+    "module_sha256": "7962f68f00d619067662b226453fad45ba46930d1607d2aba23d5791b79b3df1"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Digits.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/Modular/Digits.lean",
+    "source_sha256": "a4a0991b9493f064f6d3f2581203d54dcd68a716f14443e8e2a8c5d566005e6d",
+    "module_sha256": "a4a0991b9493f064f6d3f2581203d54dcd68a716f14443e8e2a8c5d566005e6d"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Expansion.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/Modular/Expansion.lean",
+    "source_sha256": "763311dc3d8a7c9c502c121ecd97fead4e54f0e42128dad0127053194a2041bc",
+    "module_sha256": "763311dc3d8a7c9c502c121ecd97fead4e54f0e42128dad0127053194a2041bc"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Mixture.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/Modular/Mixture.lean",
+    "source_sha256": "3a3b5e0c736ad6dde9e78a8853f1735b6e51db6e85a05cf224eeedf906efc5b9",
+    "module_sha256": "3a3b5e0c736ad6dde9e78a8853f1735b6e51db6e85a05cf224eeedf906efc5b9"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Normalization.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/Modular/Normalization.lean",
+    "source_sha256": "6b103f338bf5d09d243356ce1c3f75be29354e7b5694932905b7b7b3bfbca7ba",
+    "module_sha256": "6b103f338bf5d09d243356ce1c3f75be29354e7b5694932905b7b7b3bfbca7ba"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Rates.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/Modular/Rates.lean",
+    "source_sha256": "530c3ed486244a29050a70afdf55f1f0d68cc3ed638e95932b52cb6ade346b26",
+    "module_sha256": "530c3ed486244a29050a70afdf55f1f0d68cc3ed638e95932b52cb6ade346b26"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Separate.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/Modular/Separate.lean",
+    "source_sha256": "ee1384c800451f7c54e2c27637df98c2c4c680f591c24523887540a8dd817bab",
+    "module_sha256": "ee1384c800451f7c54e2c27637df98c2c4c680f591c24523887540a8dd817bab"
+  },
+  "OAI/NumberTheory/RankCircuits/Ports.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/Ports.lean",
+    "source_sha256": "395f10a5e0da875a6b25f85a4be10f4ffa381ea53d39192ed0fd29690f284f35",
+    "module_sha256": "395f10a5e0da875a6b25f85a4be10f4ffa381ea53d39192ed0fd29690f284f35"
+  },
+  "OAI/NumberTheory/RankCircuits/QPrice/Basic.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/QPrice/Basic.lean",
+    "source_sha256": "35398352d45fd55cc27166efb7ca713b4d87cdb0c4b1f9be04f6a530845c68a6",
+    "module_sha256": "35398352d45fd55cc27166efb7ca713b4d87cdb0c4b1f9be04f6a530845c68a6"
+  },
+  "OAI/NumberTheory/RankCircuits/QPrice/Block.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/QPrice/Block.lean",
+    "source_sha256": "6ceb0857f04b91710420e6bfdd0bf4d6f8539208405eada48b711fdf7f1fffce",
+    "module_sha256": "6ceb0857f04b91710420e6bfdd0bf4d6f8539208405eada48b711fdf7f1fffce"
+  },
+  "OAI/NumberTheory/RankCircuits/QPrice/Bounds.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/QPrice/Bounds.lean",
+    "source_sha256": "2f77dddb0187eba49544c8bd144b0cab489e07dd937278170bc033c21ebfa83e",
+    "module_sha256": "2f77dddb0187eba49544c8bd144b0cab489e07dd937278170bc033c21ebfa83e"
+  },
+  "OAI/NumberTheory/RankCircuits/QPrice/Crude.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/QPrice/Crude.lean",
+    "source_sha256": "04add750af173132fc708e4c7c4df43ac3a047668fc8d298e59a53affcf4576c",
+    "module_sha256": "04add750af173132fc708e4c7c4df43ac3a047668fc8d298e59a53affcf4576c"
+  },
+  "OAI/NumberTheory/RankCircuits/QPrice/Defs.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/QPrice/Defs.lean",
+    "source_sha256": "290117c288437a3d53b3206ca29c9e6892aba98ac6e97ce0e41c61f4fd0a961d",
+    "module_sha256": "290117c288437a3d53b3206ca29c9e6892aba98ac6e97ce0e41c61f4fd0a961d"
+  },
+  "OAI/NumberTheory/RankCircuits/QPrice/Diagonal.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/QPrice/Diagonal.lean",
+    "source_sha256": "213b496e2355be99a29b3892fe3e3770308514ba8a175ceb50f4f311def6ea5d",
+    "module_sha256": "213b496e2355be99a29b3892fe3e3770308514ba8a175ceb50f4f311def6ea5d"
+  },
+  "OAI/NumberTheory/RankCircuits/QPrice/Direct.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/QPrice/Direct.lean",
+    "source_sha256": "69ee064964c9ae4e73813520870640c4aa078920737633e94f02690528d80f36",
+    "module_sha256": "69ee064964c9ae4e73813520870640c4aa078920737633e94f02690528d80f36"
+  },
+  "OAI/NumberTheory/RankCircuits/QPrice/Nonarch.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/QPrice/Nonarch.lean",
+    "source_sha256": "7b071440033afd3739be9f86333e3f2b32a7f5b7f9b80685184da33863a7c4b3",
+    "module_sha256": "7b071440033afd3739be9f86333e3f2b32a7f5b7f9b80685184da33863a7c4b3"
+  },
+  "OAI/NumberTheory/RankCircuits/QPrice/Push.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/QPrice/Push.lean",
+    "source_sha256": "091d84852ffbbd005bf40ce6c2e00e8b6112960489ce250955a244fbef71afb1",
+    "module_sha256": "091d84852ffbbd005bf40ce6c2e00e8b6112960489ce250955a244fbef71afb1"
+  },
+  "OAI/NumberTheory/RankCircuits/QPrice/Width.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/RankCircuits/QPrice/Width.lean",
+    "source_sha256": "f204b9439ae79bc91ed1cf44e73add2c6974695e041deae1e5b9d6a709d68d9a",
+    "module_sha256": "f204b9439ae79bc91ed1cf44e73add2c6974695e041deae1e5b9d6a709d68d9a"
+  },
+  "OAI/NumberTheory/Transcendence/Arith/Adelic/Defs.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Arith/Adelic/Defs.lean",
+    "source_sha256": "2a2d3856732ab4af34ad8d29ae714b32a07840ec4f17312e1e5796f8174d9409",
+    "module_sha256": "2a2d3856732ab4af34ad8d29ae714b32a07840ec4f17312e1e5796f8174d9409"
+  },
+  "OAI/NumberTheory/Transcendence/Arith/Place/Defs.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Arith/Place/Defs.lean",
+    "source_sha256": "b65ad7b0d0d2e70a3ca3b509b42be906c24a6bdd585edf8fa6ae6543a3d88466",
+    "module_sha256": "aa9db82cf90b76fd7311c0467a91a067238564182afc8e31fb813d15dd7356fe"
+  },
+  "OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Signs.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Signs.lean",
+    "source_sha256": "d52fcd2d2555294c2082aaef01f8f8ef30bf85cdd0905290dc12b9cee1a0964d",
+    "module_sha256": "d52fcd2d2555294c2082aaef01f8f8ef30bf85cdd0905290dc12b9cee1a0964d"
+  },
+  "OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Basic.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Basic.lean",
+    "source_sha256": "f22f22dfc68bc1493ba64fa7b11b3e8c4699a2a60982f8d83942b84cb983bf77",
+    "module_sha256": "5e06a81880044d1b927fa1fdc90084a6253f2d75f35c12384f8a2bced0757733"
+  },
+  "OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Composition.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Composition.lean",
+    "source_sha256": "f43e40b97ddc27e512e4e0d9da1aa2e8eebacd221b942ba2240745b76a77053f",
+    "module_sha256": "f43e40b97ddc27e512e4e0d9da1aa2e8eebacd221b942ba2240745b76a77053f"
+  },
+  "OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Duality.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Duality.lean",
+    "source_sha256": "81d757d8887b5f03a9f6011a18ba480d4824d5ee7bcd94a04a6d7bd2423fe2cb",
+    "module_sha256": "81d757d8887b5f03a9f6011a18ba480d4824d5ee7bcd94a04a6d7bd2423fe2cb"
+  },
+  "OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Labels.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Labels.lean",
+    "source_sha256": "b39fd75a7b03ea17d9d15e9c133af794b2fd38b43534bb7097721b43ff489147",
+    "module_sha256": "b39fd75a7b03ea17d9d15e9c133af794b2fd38b43534bb7097721b43ff489147"
+  },
+  "OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Mask.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Mask.lean",
+    "source_sha256": "64c5799cf30e9ecb975d3aad89ddfadb7b321001e3c9a80366e0f3510500ac5d",
+    "module_sha256": "64c5799cf30e9ecb975d3aad89ddfadb7b321001e3c9a80366e0f3510500ac5d"
+  },
+  "OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Menu.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Menu.lean",
+    "source_sha256": "4f817f79ac6e09c950f4e43c017994f4be1c1ab34f50971cc403103724b99269",
+    "module_sha256": "4f817f79ac6e09c950f4e43c017994f4be1c1ab34f50971cc403103724b99269"
+  },
+  "OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Tensor.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Tensor.lean",
+    "source_sha256": "2ac249e1cdb51833d25250e9fb88eab3b42ce091a2b920bc52d9ec87ead9b25c",
+    "module_sha256": "a0a9b6ef7956f65de05811defccc610fb06af2fcd4d3994383b33e4c8905d8b8"
+  },
+  "OAI/NumberTheory/Transcendence/Schanuel/ThermalPrice/Eigenvector.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Schanuel/ThermalPrice/Eigenvector.lean",
+    "source_sha256": "0b0ebb0a579d1b516124ea786a4bba10284fad0dd8e86b31d2641863946205df",
+    "module_sha256": "0b0ebb0a579d1b516124ea786a4bba10284fad0dd8e86b31d2641863946205df"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/Flat/Defs.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Tensor/Flat/Defs.lean",
+    "source_sha256": "5918e122121269be3ad83a75bda3e2c1acb7798f4c218aee3e49bdf410d16d0b",
+    "module_sha256": "5918e122121269be3ad83a75bda3e2c1acb7798f4c218aee3e49bdf410d16d0b"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/Flat/Profile.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Tensor/Flat/Profile.lean",
+    "source_sha256": "34d295cf42adc411fd9f3239376d3c6463df150c112b46009748151882e0764e",
+    "module_sha256": "34d295cf42adc411fd9f3239376d3c6463df150c112b46009748151882e0764e"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/Layout.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Tensor/Layout.lean",
+    "source_sha256": "8499f180811603441190678bd2cb3c2ae12504a08bc096df07ed4b53f96e088c",
+    "module_sha256": "8499f180811603441190678bd2cb3c2ae12504a08bc096df07ed4b53f96e088c"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/Layout/Basic.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Tensor/Layout/Basic.lean",
+    "source_sha256": "b86a4592464045caafb8de0cd65b261d0854d8e51e3b468b2d1226d73544eb41",
+    "module_sha256": "b86a4592464045caafb8de0cd65b261d0854d8e51e3b468b2d1226d73544eb41"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/Layout/Restrictions.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Tensor/Layout/Restrictions.lean",
+    "source_sha256": "8846b1230e93e9fc666d9db996cf1ae3cc88c342a9633dc6e214f8afdde91770",
+    "module_sha256": "8846b1230e93e9fc666d9db996cf1ae3cc88c342a9633dc6e214f8afdde91770"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/Price.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Tensor/Price.lean",
+    "source_sha256": "633dfe06fc9207a9b1aae00351a818086b5747fe445a4d70e99c6c9af4602e3f",
+    "module_sha256": "633dfe06fc9207a9b1aae00351a818086b5747fe445a4d70e99c6c9af4602e3f"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/Price/Basic.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Tensor/Price/Basic.lean",
+    "source_sha256": "1f9b9647f2da0e38571ef746f15b65c5293042ad23ce57985f586410af835adc",
+    "module_sha256": "1f9b9647f2da0e38571ef746f15b65c5293042ad23ce57985f586410af835adc"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/Price/Power.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Tensor/Price/Power.lean",
+    "source_sha256": "5929e3e64c51d472bebd7c2741c474dc2c1ac76918d5fef3e14809a06741e0a4",
+    "module_sha256": "5929e3e64c51d472bebd7c2741c474dc2c1ac76918d5fef3e14809a06741e0a4"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/Price/Sums.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Tensor/Price/Sums.lean",
+    "source_sha256": "2c4de3c33059cacf22ebe4ea7db1cccd7ed2a321c54d027a17fec9c1f83488aa",
+    "module_sha256": "2c4de3c33059cacf22ebe4ea7db1cccd7ed2a321c54d027a17fec9c1f83488aa"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/SensorTwo/FlatSpec.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Tensor/SensorTwo/FlatSpec.lean",
+    "source_sha256": "a52c16a67f342b4f8e2bf17254715de37b7703af58b073b68d75d0e5b2cc0b4e",
+    "module_sha256": "a52c16a67f342b4f8e2bf17254715de37b7703af58b073b68d75d0e5b2cc0b4e"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/SensorTwo/Spec.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Tensor/SensorTwo/Spec.lean",
+    "source_sha256": "1b8c4104b9b0745642a306b69069f38026b5aa04cd3632a7c22125e5560b85f4",
+    "module_sha256": "1b8c4104b9b0745642a306b69069f38026b5aa04cd3632a7c22125e5560b85f4"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/Tropical/Separation.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Tensor/Tropical/Separation.lean",
+    "source_sha256": "84fac79a665747584fbbc96915a4e308a4470a61e3b0416c7dd957c432632118",
+    "module_sha256": "84fac79a665747584fbbc96915a4e308a4470a61e3b0416c7dd957c432632118"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/WireGeometry/Defs.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Tensor/WireGeometry/Defs.lean",
+    "source_sha256": "b59f9494b0ee23059bf39708b00126ee5e3c07771d8ad4ba3507617a9bb9e5d9",
+    "module_sha256": "b59f9494b0ee23059bf39708b00126ee5e3c07771d8ad4ba3507617a9bb9e5d9"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/WireGeometry/LogPrice.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/Tensor/WireGeometry/LogPrice.lean",
+    "source_sha256": "8b43f5e69c0b6d874d35148040f0a0c2594dd738008fbb8294d8f35b6c3129b4",
+    "module_sha256": "8b43f5e69c0b6d874d35148040f0a0c2594dd738008fbb8294d8f35b6c3129b4"
+  },
+  "OAI/NumberTheory/Transcendence/TensorRate/Basic.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/TensorRate/Basic.lean",
+    "source_sha256": "096c5a41bb5b8c41dc80188cdbcc407543a3d061bc0a9671c561de991092b9d0",
+    "module_sha256": "096c5a41bb5b8c41dc80188cdbcc407543a3d061bc0a9671c561de991092b9d0"
+  },
+  "OAI/NumberTheory/Transcendence/TensorRate/Blocks.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/TensorRate/Blocks.lean",
+    "source_sha256": "dbec1d8b451e325460864f121e7ce64031524620d022151575537457898250ca",
+    "module_sha256": "dbec1d8b451e325460864f121e7ce64031524620d022151575537457898250ca"
+  },
+  "OAI/NumberTheory/Transcendence/TensorRate/Coordinates.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/TensorRate/Coordinates.lean",
+    "source_sha256": "654e571b69f56934183fd9d4181e252eca5feb4b07d0d825d4ec36bd5f82a7d6",
+    "module_sha256": "654e571b69f56934183fd9d4181e252eca5feb4b07d0d825d4ec36bd5f82a7d6"
+  },
+  "OAI/NumberTheory/Transcendence/TensorRate/Layout.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/TensorRate/Layout.lean",
+    "source_sha256": "17074983934f321cf50f51dc93aa82703e5008b48fd8ea73aca1f9543f1836e2",
+    "module_sha256": "17074983934f321cf50f51dc93aa82703e5008b48fd8ea73aca1f9543f1836e2"
+  },
+  "OAI/NumberTheory/Transcendence/TensorRate/Modular.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/TensorRate/Modular.lean",
+    "source_sha256": "2131d36570a835e00657bcbe8d6474eeebc15b2c4e794439b9c4e1cb44162340",
+    "module_sha256": "2131d36570a835e00657bcbe8d6474eeebc15b2c4e794439b9c4e1cb44162340"
+  },
+  "OAI/NumberTheory/Transcendence/TensorRate/Semiring.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/TensorRate/Semiring.lean",
+    "source_sha256": "95d6a293b01a69a67d88f13287cce2bd5bd63dea451bc4d6acee91c96a298b1a",
+    "module_sha256": "95d6a293b01a69a67d88f13287cce2bd5bd63dea451bc4d6acee91c96a298b1a"
+  },
+  "OAI/NumberTheory/Transcendence/TensorRate/Support.lean": {
+    "source": "openai/math",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "path": "lean/OAI/NumberTheory/Transcendence/TensorRate/Support.lean",
+    "source_sha256": "3c8021ad38914e7ba65c53aa8b4c1f701627b3549ab14afa992031aaeca719ed",
+    "module_sha256": "3c8021ad38914e7ba65c53aa8b4c1f701627b3549ab14afa992031aaeca719ed"
+  },
+  "PacketStatement.lean": {
+    "source": "RationalTensorBridge",
+    "revision": "see source_sha256",
+    "path": "PacketStatement.lean",
+    "source_sha256": "033da6add6e567eee5324af8f9dc36a0ced014b2239aa249c6e2344610e123cb",
+    "module_sha256": "1a243230a360efb644bbf8551117de36373886140addd343e33a8e2ef46271a5"
+  },
+  "Pointwise.lean": {
+    "source": "RationalTensorBridge",
+    "revision": "see source_sha256",
+    "path": "Pointwise.lean",
+    "source_sha256": "e0873fe77ebf610fe49d52501f2639e0b578a966c5092f261f702296b36231e5",
+    "module_sha256": "efaf6c771a5f0dbba7064d4eeaeb29814eddd76cf85c4fa3584adeb8fcbc2178"
+  },
+  "Spectrum.lean": {
+    "source": "RationalTensorBridge",
+    "revision": "see source_sha256",
+    "path": "Spectrum.lean",
+    "source_sha256": "b079bd041a23f82c8e7a8a31115a0a4eb42f0346a12e8f6272a51dcbb7854d39",
+    "module_sha256": "a3f313a22eb91dd7ec2b11c0ace1bc09664396d2698868ea3374346ea797b6ca"
+  }
+}

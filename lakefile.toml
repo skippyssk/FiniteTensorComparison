@@ -1,0 +1,83 @@
+name = "TensorComparison"
+version = "1.0.0"
+defaultTargets = ["Challenge", "Solution"]
+
+[leanOptions]
+autoImplicit = false
+maxSynthPendingDepth = 3
+weak.linter.concreteInstances = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "ActualBack"
+
+[[lean_lib]]
+name = "ActualBuy"
+
+[[lean_lib]]
+name = "ActualClear"
+
+[[lean_lib]]
+name = "ActualComparison"
+
+[[lean_lib]]
+name = "ActualDefs"
+
+[[lean_lib]]
+name = "ActualFourier"
+
+[[lean_lib]]
+name = "ActualMask"
+
+[[lean_lib]]
+name = "ActualOrder"
+
+[[lean_lib]]
+name = "ActualPackets"
+
+[[lean_lib]]
+name = "ActualPoint"
+
+[[lean_lib]]
+name = "ActualPre"
+
+[[lean_lib]]
+name = "ActualRational"
+
+[[lean_lib]]
+name = "ActualSpan"
+
+[[lean_lib]]
+name = "ActualTicket"
+
+[[lean_lib]]
+name = "Lib"
+
+[[lean_lib]]
+name = "Modular"
+
+[[lean_lib]]
+name = "New"
+
+[[lean_lib]]
+name = "OAI"
+
+[[lean_lib]]
+name = "PacketStatement"
+
+[[lean_lib]]
+name = "Pointwise"
+
+[[lean_lib]]
+name = "Spectrum"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+

@@ -1,0 +1,11 @@
+PASS Palomar submission_contract + v0.4 schema
+schema.json 251bf810801c69c771db60a139854acb8bffb4a9903c7d7d4291d781215c19c2
+contract/scripts/submission_contract.py 264b7da57bd099b7cd4da15b580b32978671a60b8b396c60920f584176224cc3
+PASS pinned computational inputs agree with the Linux build
+PASS 110 Lean modules with no source over 10,000 lines
+PASS 202 lines and 9,215 bytes in the Mathlib-only Challenge
+PASS 4 compared theorem names aligned with formalization.yaml
+PASS no definition holes permitted
+PASS 108 module hashes against source-map.json
+PASS con-ron, NanoDa and Lean kernel acceptance in local Comparator
+PASS root Apache-2.0 licence

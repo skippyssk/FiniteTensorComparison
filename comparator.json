@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "FinitePackets.equivalence",
+    "TensorComparison.dictionary_iff_bounded",
+    "TensorComparison.equivalence",
+    "TensorComparison.fourier"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
